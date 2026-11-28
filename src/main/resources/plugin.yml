@@ -1,0 +1,20 @@
+name: CratesTP
+version: 1.0.0
+main: de.cratestp.CratesTP
+api-version: '26.3'
+author: ChatGPT
+description: Einfaches Crates-Teleport-Plugin für Paper 26.3
+
+commands:
+  setcrates:
+    description: Speichert die aktuelle Position als Crates-Ziel
+    usage: /setcrates
+    permission: cratestp.set
+  tptocrates:
+    description: Teleportiert dich zu den Crates
+    usage: /tptocrates
+
+permissions:
+  cratestp.set:
+    description: Darf die Crates-Position festlegen
+    default: op
